@@ -666,3 +666,70 @@ def convert_to_celsius(temp):
     return result
 ```
 
+#### Тип данных bool и NoneType
+
+Логические значения `True` (истина) и `False` (ложь) представляют тип данных `bool`.
+
+Функция `bool()` приводит другие типы данных к булевым по следущим правилам
+
+- __строки:__ пустая строка – ложь (False), непустая строка – истина (True);
+- __числа:__ нулевое число – ложь (False), ненулевое число (в том числе и меньшее нуля) – истина (True);
+- __списки:__ пустой список – ложь (False), непустой – истина (True).
+
+Функиция `isinstance()` используется для проверки принадлежности обьекта к типу данных
+
+Например данный код:
+
+```
+print(isinstance(3, int))
+print(isinstance(3.5, float))
+print(isinstance('Beegeek', str))
+print(isinstance([1, 2, 3], list))
+print(isinstance(True, bool))
+print(isinstance(3.5, int))
+print(isinstance('Beegeek', float))
+```
+
+Выведет 
+
+```
+True
+True
+True
+True
+True
+False
+False
+```
+
+Функция `type()` позволяет получить тип указанного в качестве аргумента объекта.
+
+Данный код
+
+```
+print(type(3))
+print(type(3.5))
+print(type('Beegeek'))
+print(type([1, 2, 3]))
+print(type(True))
+```
+
+Выводит
+
+```
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'list'>
+<class 'bool'>
+```
+
+`None` используют когда необходимо создать как бы путсую переменную. При этом None означает полную пустоту и не равен `0` `''` `False`. `None` - обьект специального типа данных `NoneType`. Все переменные которым присвоино значение None ссылаются на один и тот же обьект типа NoneType. Это синглтон и создание своего экземпляра NoneType недопустимо.
+
+Для сравнение для типа `None` рекомендуется использовать `is`
+
+```
+var = None
+if var is None:  # используем оператор is
+  print('None')
+```
