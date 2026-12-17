@@ -1,3 +1,11 @@
+Интерфейс датчиков ЮАРТ, NLink протокол
+
+Мануалы и протоколы:
+
+https://www.nooploop.com/download/
+
+
+
 0) Подготовка окружения
 
     sudo usermod -aG dialout "$USER"
